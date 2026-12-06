@@ -1,0 +1,26 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- 本地数据 / 日志（体积大，禁止提交） ----------
+data/*
+!data/.gitkeep
+*.db
+*.db-shm
+*.db-wal
+*.log
+task_state.json
+
+# ---------- IDE / 系统 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
